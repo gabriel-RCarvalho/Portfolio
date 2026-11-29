@@ -5,21 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./assets/css/normalize.css" />
     <link rel="stylesheet" href="./assets/css/style.css" />
+
+    <script
+      src="https://kit.fontawesome.com/39227e3d31.js"
+      crossorigin="anonymous"
+    ></script>
     <title>Portfólio</title>
   </head>
   <body>
-    <header>
-      <h1>Portfólio</h1>
+    <div class="bg-dark">
+      <header>
+        <h1>Portfólio</h1>
 
-      <nav>
-        <a href="#home" target="_self">Home</a>
-        <a href="#sobre" target="_self">Sobre</a>
-        <a href="#projetos" target="_self">Projetos</a>
-        <a href="#servico" target="_self">Serviços</a>
-        <a href="#conhecimento" target="_self">Conhecimento</a>
-        <a href="#contato" target="_self">Contato</a>
-      </nav>
-    </header>
+        <nav>
+          <a href="#home" target="_self">Home</a>
+          <a href="#sobre" target="_self">Sobre</a>
+          <a href="#projetos" target="_self">Projetos</a>
+          <a href="#servico" target="_self">Serviços</a>
+          <a href="#conhecimento" target="_self">Conhecimento</a>
+          <a href="#contato" target="_self">Contato</a>
+        </nav>
+      </header>
+    </div>
 
     <main>
       <section id="home">
@@ -90,50 +97,189 @@
 
           <article class="card">
             <img
-              src="/assets/img/cards/img_celular.png"
-              alt="um celular ligado"
+              src="/assets/img/dev.png"
+              alt="Uma foto de quem fez o portifólio"
             />
-            <h3>Landing Page</h3>
-            <p>
-              Risus ac nisl, augue fermentum dis congue ornare dignissim
-              lobortis. Est tincidunt purus enim amet. augue fermentum dis
-              dignissim.
-            </p>
-          </article>
-        </div>
 
-        <a class="btn" href="http://github.com" target="_blank"
-          >Repositórios no Github</a
-        >
-      </section>
+            <div class="sobre-content">
+              <p>
+                Estudante de Ciência da Computação na Unifei. Tive uma boa base
+                prática sólida em programação, durante o ensino médio técnico em
+                Desenvolvimento de Sistemas.
+              </p>
+              <p>
+                Atualmente, busco aprofundar meus conhecimentos através da
+                graduação, com o objetivo de unir a experiência técnica com o
+                rigor a teoria desenvolvida pela graduação
+              </p>
+            </div>
 
-      <section id="servico">
-        <div class="servicos">
-          <h2>Serviços</h2>
-          <ul class="base-list servicos-list">
-            <li>Web Development</li>
-            <li>Mobile App</li>
-            <li>Web Design</li>
+            <div class="sobre-links">
+              <a
+                class="btn w-100"
+                href="https://www.linkedin.com/in/gabriel-carvalho-b8a214326/"
+                target="_blank"
+              >
+                <i class="fa-brands fa-square-linkedin fa-xl"></i> Perfil do
+                linkedin</a
+              >
+              <a
+                class="btn w-100"
+                href="http://instagram.com/gabriel_rcarvalho_"
+                target="_blank"
+              >
+                <i class="fa-brands fa-instagram fa-xl"></i>Perfil do
+                instagram</a
+              >
+            </div>
+          </div>
+
+          <div class="desktop-sobre">
+            <div class="sobre-left">
+              <img
+                src="/assets/img/dev.png"
+                alt="Uma foto de quem fez o portifólio"
+              />
+              <div class="sobre-links">
+                <a
+                  class="btn w-100"
+                  href="https://www.linkedin.com/in/gabriel-carvalho-b8a214326/"
+                  target="_blank"
+                >
+                  <i class="fa-brands fa-square-linkedin fa-xl"></i>Perfil do
+                  linkedin
+                </a>
+                <a
+                  class="btn w-100"
+                  href="http://instagram.com/gabriel_rcarvalho_"
+                  target="_blank"
+                >
+                  <i class="fa-brands fa-instagram fa-xl"></i>Perfil do
+                  instagram
+                </a>
+              </div>
+            </div>
+
+            <div class="sobre-right">
+              <h2>Sobre</h2>
+              <div class="sobre-content">
+                <p>
+                  Estudante de Ciência da Computação na Unifei. Tive uma base
+                  prática sólida em programação, durante o ensino médio técnico
+                  em Desenvolvimento de Sistemas.
+                </p>
+                <p>
+                  Atualmente, busco aprofundar meus conhecimentos através da
+                  graduação, com o objetivo de unir a experiência técnica com a
+                  teoria desenvolvida na universidade.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="wrapper">
+        <section id="projetos">
+          <h2>Projetos</h2>
+
+          <div class="cards-wrapper">
+            <article class="card">
+              <img
+                src="/assets/img/cards/img_interclasse.jpg"
+                alt="um caderno com umas coisas escritas e uma caneta"
+              />
+              <h3>InterClass Manager</h3>
+              <p>
+                Projeto para gerenciar o evento de interclasse feito no último
+                ano do ensino médio.
+              </p>
+            </article>
+
+            <article class="card">
+              <img
+                src="/assets/img/cards/img_hackathon.jpg"
+                alt="várias pessoas usando laptops"
+              />
+              <h3>Hackathon</h3>
+              <p>
+                Projeto em grupo feito durante o evento de Hackathon da Unifei,
+                o tema era visão computacional.
+              </p>
+            </article>
+
+            <article class="card">
+              <img
+                src="/assets/img/cards/img_portfolio.jpg"
+                alt="uma imagem de fundo azul escrito portfólio"
+              />
+              <h3>Portfólio</h3>
+              <p>Esses site que vocês estão vendo agora.</p>
+            </article>
+          </div>
+
+          <a class="btn" href="https://github.com/GabrielRC2" target="_blank">
+            <i class="fa-brands fa-github fa-xl"></i> Repositório github
+          </a>
+        </section>
+      </div>
+
+      <div class="bg-dark">
+        <section id="servico">
+          <div class="servicos">
+            <h2>Serviços</h2>
+            <ul class="base-list servicos-list">
+              <li>Web Development</li>
+              <li>Mobile App</li>
+              <li>Web Design</li>
+            </ul>
+          </div>
+
+          <div class="conhecimentos">
+            <h2>Conhecimentos</h2>
+
+            <ul class="base-list conhecimencos-list">
+              <li><i class="fa-brands fa-css3-alt fa-xl"></i></li>
+              <li><i class="fa-solid fa-database fa-xl"></i></li>
+              <li><i class="fa-brands fa-square-js fa-xl"></i></li>
+              <li><i class="fa-brands fa-github fa-xl"></i></li>
+              <li><i class="fa-brands fa-html5 fa-xl"></i></li>
+            </ul>
+          </div>
+        </section>
+      </div>
+
+      <div>
+        <section id="contato">
+          <h2>ENTRE EM CONTATO</h2>
+          <ul>
+            <li>
+              <span class="icon"><i class="fa-solid fa-phone fa-lg"></i></span>
+              (19) 98949-7517
+            </li>
+            <li>
+              <span class="icon"
+                ><i class="fa-regular fa-envelope fa-lg"></i
+              ></span>
+              <a href="mailto:gabrielrc2020usa@gmail.com">
+                gabrielrc2020usa@gmail.com
+              </a>
+            </li>
+            <li>
+              <span class="icon"
+                ><i class="fa-brands fa-instagram fa-lg"></i
+              ></span>
+              <a href="http://instagram.com/gabriel_rcarvalho_" target="_blank">
+                @gabriel_rcarvalho_
+              </a>
+            </li>
           </ul>
-        </div>
+        </section>
+      </div>
 
-        <div class="conhecimencos">
-          <h2>Conhecimentos</h2>
-
-          <ul class="base-list conhecimencos-list">
-            <li>CSS</li>
-            <li>JS</li>
-            <li>FIGMA</li>
-            <li>PHOTOSHOP</li>
-            <li>GIT</li>
-            <li>HTML</li>
-          </ul>
-        </div>
-      </section>
-
-      <section id="contato">
-        <a href="https://github.com/GabrielRC2"> @GabrielRC2</a>
-      </section>
+      <div>
+        <footer>Desenvolvido por Gabriel Roberto Carvalho</footer>
+      </div>
     </main>
   </body>
 </html>
