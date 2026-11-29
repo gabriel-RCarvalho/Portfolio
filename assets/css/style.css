@@ -3,7 +3,7 @@
 /*utilidades*/
 
 :root{
-    --clr-primary: #e02d2d;
+    --clr-primary: rgb(67, 98, 117);
     --clr-black: #191919;
     --clr-white: #EEF2F5;
 
@@ -199,6 +199,7 @@ header nav a{
     max-width: 460px;
 }
 
+
 .sobre-left{
     display: flex;
     flex-direction: column;
@@ -232,6 +233,7 @@ header nav a{
     border-radius: 4px;
 
     max-width: 250px;
+    max-height: 250px;
 }
 
 .card > img{
